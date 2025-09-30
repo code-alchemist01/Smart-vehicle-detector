@@ -1,0 +1,14 @@
+# Car Detection Dataset Configuration for YOLOv8
+# Dataset path (relative to this YAML file)
+path: .  # dataset root dir
+
+# Train and validation image directories (relative to 'path')
+train: data/train/images  # train images
+val: data/val/images      # val images
+
+# Class names
+names:
+  0: car
+
+# Number of classes
+nc: 1

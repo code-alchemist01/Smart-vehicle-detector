@@ -1,0 +1,38 @@
+# YOLOv8 Araç Tespit Sistemi - Gerekli Paketler
+
+# Core ML/AI Libraries
+ultralytics>=8.0.0          # YOLOv8 model framework
+torch>=2.0.0                # PyTorch deep learning framework
+torchvision>=0.15.0         # Computer vision utilities
+torchaudio>=2.0.0           # Audio processing (PyTorch dependency)
+
+# Computer Vision
+opencv-python>=4.8.0        # OpenCV for image/video processing
+Pillow>=9.5.0               # Python Imaging Library
+
+# Data Processing & Analysis
+numpy>=1.24.0               # Numerical computing
+pandas>=2.0.0               # Data manipulation and analysis
+matplotlib>=3.7.0           # Plotting library
+seaborn>=0.12.0             # Statistical data visualization
+
+# CLI & User Interface
+rich>=13.0.0                # Rich text and beautiful formatting in terminal
+click>=8.1.0                # Command line interface creation toolkit
+
+# Utilities
+tqdm>=4.65.0                # Progress bars
+requests>=2.31.0            # HTTP library
+PyYAML>=6.0                 # YAML parser
+
+# Optional: For better performance
+# psutil>=5.9.0             # System and process utilities
+# GPUtil>=1.4.0             # GPU monitoring
+
+# Development & Testing (optional)
+# pytest>=7.4.0            # Testing framework
+# black>=23.0.0             # Code formatter
+# flake8>=6.0.0             # Code linter
+
+# Note: For CUDA support, install PyTorch with CUDA:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118

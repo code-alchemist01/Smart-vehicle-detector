@@ -1,0 +1,51 @@
+# YOLOv8 Araç Tespit Sistemi - .gitignore
+
+# Cache dosyaları
+*.cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Geçici dosyalar
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE dosyaları
+.vscode/
+.idea/
+.qodo/
+*.swp
+*.swo
+
+# Model dosyaları (sadece best.pt'yi sakla)
+yolo*.pt
+!runs/detect/car_detection_v1/weights/best.pt
+
+# Eğitim sırasında oluşan gereksiz dosyalar
+runs/detect/*/train_batch*.jpg
+runs/detect/*/val_batch*.jpg
+runs/detect/*/labels.jpg
+runs/detect/test_inference/
+runs/detect/val/
+
+# Video analiz sonuçları (geçici)
+video_analysis_results/
+
+# Log dosyaları
+*.log
+logs/
+
+# Sistem dosyaları
+.env
+.env.local
+.env.*.local
+
+# Backup dosyaları
+*.bak
+*.backup
+
+# Çıktı dosyaları (geçici)
+output/
+temp_output/
