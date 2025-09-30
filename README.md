@@ -123,6 +123,18 @@ car-detection/
 🎚️ Parametreleri ayarlayın
 ⏱️ Maksimum süreyi belirtin (opsiyonel)
 ```
+<img width="972" height="799" alt="Ekran görüntüsü 2025-09-30 153052" src="https://github.com/user-attachments/assets/e6421ce9-03fa-4915-ba3d-ea4a2af164ad" />
+
+<img width="649" height="291" alt="Ekran görüntüsü 2025-09-30 153210" src="https://github.com/user-attachments/assets/4a7ec8ef-e829-4f8e-a19c-ed348d7b005b" />
+
+<img width="791" height="586" alt="Ekran görüntüsü 2025-09-30 153107" src="https://github.com/user-attachments/assets/aa5cb8fb-7682-4fc8-a15e-0e38f73d3128" />
+
+<img width="964" height="803" alt="Ekran görüntüsü 2025-09-30 153029" src="https://github.com/user-attachments/assets/98d183fa-58d5-4333-975a-7ff07b81cb9c" />
+
+<img width="1118" height="685" alt="Ekran görüntüsü 2025-09-30 153304" src="https://github.com/user-attachments/assets/b6e18cd2-a203-499e-9532-38c69566ab10" />
+
+<img width="792" height="472" alt="Ekran görüntüsü 2025-09-30 152100" src="https://github.com/user-attachments/assets/95b610e9-587c-4e6f-9903-cdf422af4dbd" />
+
 
 ## 🎨 Görselleştirme
 
