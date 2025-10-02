@@ -29,6 +29,9 @@ pip install -r requirements.txt
 
 ### Kullanım
 ```bash
+# Model eğitimini yapmak
+python train_yolov8.py 
+
 # Ana uygulamayı başlat
 python car_detector_cli.py
 ```
@@ -184,7 +187,7 @@ car-detection/
 
 ## 📞 Destek
 
-Sorunlar için:
+Sorunlar için: ibrahimkutaysahin577@gmail.com
 1. Sistem bilgilerini kontrol edin (Menü → 7)
 2. Log dosyalarını inceleyin
 3. GPU durumunu doğrulayın
